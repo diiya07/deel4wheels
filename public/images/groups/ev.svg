@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="ev-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1F2124"/><stop offset="100%" stop-color="#2D3741"/></linearGradient>
+    <linearGradient id="ev-acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#E10600"/><stop offset="100%" stop-color="#FF7A00"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#ev-bg)"/>
+  <ellipse cx="400" cy="346" rx="285" ry="22" fill="#000" fill-opacity="0.45"/>
+  <path d="M160 272 L188 194 Q240 144 375 144 L505 148 Q575 164 622 220 L648 258 Q652 284 628 292 L175 292 Q155 290 160 272 Z" fill="#F7F7F5"/>
+  <path d="M214 200 Q255 158 372 158 L492 162 Q545 174 580 206 Z" fill="#1F2124"/>
+  <path d="M385 158 L385 204" stroke="#F7F7F5" stroke-width="6"/>
+  <rect x="180" y="240" width="435" height="7" rx="3.5" fill="url(#ev-acc)"/>
+  <circle cx="265" cy="296" r="48" fill="#1F2124" stroke="#E6E8EA" stroke-width="7"/>
+  <circle cx="265" cy="296" r="22" fill="#FF7A00"/>
+  <circle cx="550" cy="296" r="48" fill="#1F2124" stroke="#E6E8EA" stroke-width="7"/>
+  <circle cx="550" cy="296" r="22" fill="#FF7A00"/>
+  <!-- Bolt icon -->
+  <path d="M710 52 L690 84 L708 84 L698 114 L728 76 L710 76 Z" fill="#FF7A00"/>
+  <text x="48" y="64" font-family="system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="2" fill="#FF7A00">ELECTRIC VEHICLE GROUP</text>
+</svg>

@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --d4w-charcoal: #1F2124;
+  --d4w-gunmetal: #3A4148;
+  --d4w-red: #E10600;
+  --d4w-orange: #FF7A00;
+  --d4w-offwhite: #F7F7F5;
+  --d4w-lightgrey: #E6E8EA;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--d4w-offwhite);
+  color: var(--d4w-charcoal);
+  font-family: var(--font-sans), var(--font-devanagari), var(--font-gujarati), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--d4w-orange);
+  outline-offset: 2px;
+}
+
+/* Smooth accordion details animation fallback */
+details summary::-webkit-details-marker {
+  display: none;
+}

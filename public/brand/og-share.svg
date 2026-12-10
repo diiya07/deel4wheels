@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1F2124"/>
+      <stop offset="60%" stop-color="#282C31"/>
+      <stop offset="100%" stop-color="#3A4148"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E10600"/>
+      <stop offset="100%" stop-color="#FF7A00"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="8" fill="url(#accent)"/>
+  <circle cx="1060" cy="120" r="220" fill="#E10600" fill-opacity="0.08"/>
+  <circle cx="1120" cy="540" r="260" fill="#FF7A00" fill-opacity="0.08"/>
+  <!-- Badge -->
+  <rect x="88" y="135" width="128" height="128" rx="30" fill="#1F2124" stroke="#E6E8EA" stroke-opacity="0.2" stroke-width="3"/>
+  <circle cx="152" cy="199" r="42" fill="none" stroke="#3A4148" stroke-width="12"/>
+  <path d="M142 157.5 A42 42 0 0 1 162 157.5" fill="none" stroke="url(#accent)" stroke-width="12"/>
+  <path d="M114 199 L136 199 M168 199 L190 199 M152 215 L152 237" stroke="#E6E8EA" stroke-opacity="0.4" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="152" cy="199" r="18" fill="#1F2124" stroke="url(#accent)" stroke-width="3.5"/>
+  <text x="152" y="207" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="900" fill="#F7F7F5">4</text>
+  <!-- Title -->
+  <text x="248" y="206" font-family="system-ui, sans-serif" font-size="68" font-weight="900" fill="#F7F7F5">Deal<tspan fill="url(#accent)">4</tspan>Wheels</text>
+  <text x="252" y="248" font-family="system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#FF7A00">BUY SMARTER. TOGETHER.</text>
+  <!-- Tagline -->
+  <text x="88" y="360" font-family="system-ui, sans-serif" font-size="48" font-weight="800" fill="#F7F7F5">Drive home a better deal.</text>
+  <text x="88" y="420" font-family="system-ui, sans-serif" font-size="28" font-weight="400" fill="#E6E8EA">Join a car-buying group and get coordinated dealer offers.</text>
+  <!-- Pills -->
+  <rect x="88" y="485" width="230" height="48" rx="24" fill="#3A4148"/>
+  <text x="203" y="516" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#F7F7F5">Zero Buyer Fee</text>
+  <rect x="336" y="485" width="310" height="48" rx="24" fill="#3A4148"/>
+  <text x="491" y="516" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#F7F7F5">Authorised Car Dealers</text>
+  <rect x="664" y="485" width="280" height="48" rx="24" fill="#3A4148"/>
+  <text x="804" y="516" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#F7F7F5">EN • हिन्दी • ગુજરાતી</text>
+  <text x="1112" y="585" text-anchor="end" font-family="system-ui, sans-serif" font-size="20" font-weight="600" fill="#E6E8EA" fill-opacity="0.7">deal4wheels.in</text>
+</svg>

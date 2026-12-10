@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Deal4Wheels Emblem">
+  <defs>
+    <linearGradient id="d4w-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3A4148"/>
+      <stop offset="100%" stop-color="#1F2124"/>
+    </linearGradient>
+    <linearGradient id="d4w-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E10600"/>
+      <stop offset="100%" stop-color="#FF7A00"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer four-wheel badge frame -->
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#1F2124" stroke="#3A4148" stroke-width="4"/>
+  <!-- 4 corner wheel-lug accents representing 4 wheels / group -->
+  <circle cx="24" cy="24" r="4" fill="#FF7A00"/>
+  <circle cx="104" cy="24" r="4" fill="#E10600"/>
+  <circle cx="24" cy="104" r="4" fill="#E10600"/>
+  <circle cx="104" cy="104" r="4" fill="#FF7A00"/>
+  <!-- Steering wheel outer ring -->
+  <circle cx="64" cy="64" r="38" fill="none" stroke="url(#d4w-rim)" stroke-width="11"/>
+  <circle cx="64" cy="64" r="38" fill="none" stroke="#E6E8EA" stroke-width="2" stroke-opacity="0.25"/>
+  <!-- Top racing stripe marker -->
+  <path d="M56 26.5 A38 38 0 0 1 72 26.5" fill="none" stroke="url(#d4w-accent)" stroke-width="11" stroke-linecap="butt"/>
+  <!-- Steering wheel spokes (4-spoke geometric) -->
+  <path d="M29 64 L51 64 M77 64 L99 64 M64 77 L64 99" stroke="#3A4148" stroke-width="9" stroke-linecap="round"/>
+  <path d="M31 64 L49 64 M79 64 L97 64 M64 79 L64 97" stroke="#E6E8EA" stroke-width="2" stroke-opacity="0.35" stroke-linecap="round"/>
+  <!-- Center hub with bold '4' -->
+  <circle cx="64" cy="64" r="16" fill="#1F2124" stroke="url(#d4w-accent)" stroke-width="3"/>
+  <text x="64" y="71" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="900" fill="#F7F7F5">4</text>
+</svg>

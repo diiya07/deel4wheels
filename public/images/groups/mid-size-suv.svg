@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="ms-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1F2124"/><stop offset="100%" stop-color="#3A4148"/></linearGradient>
+    <linearGradient id="ms-acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#E10600"/><stop offset="100%" stop-color="#FF7A00"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#ms-bg)"/>
+  <ellipse cx="400" cy="346" rx="305" ry="22" fill="#000" fill-opacity="0.45"/>
+  <path d="M135 270 L155 182 Q200 135 330 135 L515 135 Q585 148 630 212 L662 252 Q668 282 644 290 L155 290 Q132 288 135 270 Z" fill="#F7F7F5"/>
+  <path d="M180 192 Q215 150 328 148 L502 150 Q555 162 590 202 Z" fill="#1F2124"/>
+  <path d="M345 148 L345 198 M470 150 L470 200" stroke="#F7F7F5" stroke-width="6"/>
+  <rect x="165" y="236" width="465" height="7" rx="3.5" fill="url(#ms-acc)"/>
+  <circle cx="250" cy="296" r="52" fill="#1F2124" stroke="#E6E8EA" stroke-width="7"/>
+  <circle cx="250" cy="296" r="25" fill="#3A4148"/>
+  <circle cx="565" cy="296" r="52" fill="#1F2124" stroke="#E6E8EA" stroke-width="7"/>
+  <circle cx="565" cy="296" r="25" fill="#3A4148"/>
+  <text x="48" y="64" font-family="system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="2" fill="#FF7A00">MID-SIZE SUV GROUP</text>
+</svg>

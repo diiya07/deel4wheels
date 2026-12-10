@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="hb-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1F2124"/><stop offset="100%" stop-color="#3A4148"/></linearGradient>
+    <linearGradient id="hb-acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#E10600"/><stop offset="100%" stop-color="#FF7A00"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#hb-bg)"/>
+  <ellipse cx="400" cy="340" rx="280" ry="22" fill="#000" fill-opacity="0.45"/>
+  <path d="M165 280 L195 215 Q245 160 365 155 L485 155 Q560 160 615 225 L645 265 Q650 285 630 295 L180 295 Q160 295 165 280 Z" fill="#F7F7F5"/>
+  <path d="M235 215 Q275 170 365 168 L475 168 Q535 172 575 215 Z" fill="#1F2124"/>
+  <path d="M375 168 L375 215" stroke="#F7F7F5" stroke-width="6"/>
+  <rect x="190" y="242" width="420" height="7" rx="3.5" fill="url(#hb-acc)"/>
+  <circle cx="265" cy="298" r="46" fill="#1F2124" stroke="#E6E8EA" stroke-width="6"/>
+  <circle cx="265" cy="298" r="22" fill="#3A4148"/>
+  <circle cx="545" cy="298" r="46" fill="#1F2124" stroke="#E6E8EA" stroke-width="6"/>
+  <circle cx="545" cy="298" r="22" fill="#3A4148"/>
+  <text x="48" y="64" font-family="system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="2" fill="#FF7A00">HATCHBACK GROUP</text>
+</svg>

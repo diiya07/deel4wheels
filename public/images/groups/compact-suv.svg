@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="cs-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1F2124"/><stop offset="100%" stop-color="#3A4148"/></linearGradient>
+    <linearGradient id="cs-acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#E10600"/><stop offset="100%" stop-color="#FF7A00"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#cs-bg)"/>
+  <ellipse cx="400" cy="346" rx="285" ry="22" fill="#000" fill-opacity="0.45"/>
+  <path d="M160 272 L185 192 Q230 142 350 140 L495 142 Q565 152 615 215 L645 255 Q650 282 628 290 L175 290 Q155 288 160 272 Z" fill="#F7F7F5"/>
+  <path d="M210 198 Q248 156 350 154 L485 156 Q540 165 575 204 Z" fill="#1F2124"/>
+  <path d="M370 154 L370 202" stroke="#F7F7F5" stroke-width="6"/>
+  <rect x="180" y="238" width="435" height="7" rx="3.5" fill="url(#cs-acc)"/>
+  <circle cx="265" cy="296" r="50" fill="#1F2124" stroke="#E6E8EA" stroke-width="7"/>
+  <circle cx="265" cy="296" r="24" fill="#3A4148"/>
+  <circle cx="550" cy="296" r="50" fill="#1F2124" stroke="#E6E8EA" stroke-width="7"/>
+  <circle cx="550" cy="296" r="24" fill="#3A4148"/>
+  <text x="48" y="64" font-family="system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="2" fill="#FF7A00">COMPACT SUV GROUP</text>
+</svg>

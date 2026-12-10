@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" width="420" height="96" role="img" aria-label="Deal4Wheels">
+  <defs>
+    <linearGradient id="d4w-accent-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E10600"/>
+      <stop offset="100%" stop-color="#FF7A00"/>
+    </linearGradient>
+  </defs>
+  <!-- Emblem -->
+  <rect x="8" y="8" width="80" height="80" rx="20" fill="#1F2124" stroke="#3A4148" stroke-width="3"/>
+  <circle cx="21" cy="21" r="2.8" fill="#FF7A00"/>
+  <circle cx="75" cy="21" r="2.8" fill="#E10600"/>
+  <circle cx="21" cy="75" r="2.8" fill="#E10600"/>
+  <circle cx="75" cy="75" r="2.8" fill="#FF7A00"/>
+  <circle cx="48" cy="48" r="26" fill="none" stroke="#3A4148" stroke-width="8"/>
+  <path d="M42 22.5 A26 26 0 0 1 54 22.5" fill="none" stroke="url(#d4w-accent-l)" stroke-width="8"/>
+  <path d="M24 48 L38 48 M58 48 L72 48 M48 58 L48 72" stroke="#E6E8EA" stroke-opacity="0.45" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="48" cy="48" r="11" fill="#1F2124" stroke="url(#d4w-accent-l)" stroke-width="2.5"/>
+  <text x="48" y="53" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="900" fill="#F7F7F5">4</text>
+  <!-- Wordmark for light backgrounds -->
+  <text x="106" y="55" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8" fill="#1F2124">Deal<tspan fill="url(#d4w-accent-l)">4</tspan>Wheels</text>
+  <text x="108" y="76" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#3A4148">BUY SMARTER. TOGETHER.</text>
+</svg>
